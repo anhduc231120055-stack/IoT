@@ -1,0 +1,12 @@
+# PlatformIO & IDE
+.pio/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Secrets & runtime state
+bot_config.json
+registered_chats.json
+.env
